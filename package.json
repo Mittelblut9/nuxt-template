@@ -43,7 +43,7 @@
     "pinia": "4.0.3",
     "postcss": "8.5.28",
     "postcss-loader": "8.2.1",
-    "sass": "1.105.1",
+    "sass": "2.3.0",
     "sass-loader": "17.0.1",
     "sass-migrator": "2.6.1",
     "tailwindcss": "4.3.3",
